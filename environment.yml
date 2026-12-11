@@ -1,0 +1,23 @@
+name: tianshan-publication
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13.7
+  - numpy=2.2.0
+  - scipy=1.14.1
+  - pandas=2.3.0
+  - matplotlib=3.9.4
+  - seaborn=0.13.2
+  - scikit-learn=1.6.1
+  - joblib=1.5.3
+  - threadpoolctl=3.6.0
+  - openpyxl=3.1.5
+  - pillow=11.3.0
+  - ipykernel=6.29.5
+  - notebook=7.3.3
+  - ipython=8.37.0
+  - nbformat=5.10.4
+  - pyshp=2.3.1
+  - shapely=2.1.2
+  - pyproj=3.7.2
