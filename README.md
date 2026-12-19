@@ -1,6 +1,6 @@
 # Tian Shan flexural modeling
 
-Code and prepared profile data accompanying *Glacial erosion outpaces tectonic surface uplift in the high mountain belts of Central Asia*. The notebooks reproduce flexural inversions for 168 individual sections in eight section zones (A–H) under 21 modeling scenarios.
+Code and prepared profile data accompanying *Glacial erosion outpaces tectonic rock uplift in the high mountain belts of Central Asia*. The notebooks reproduce flexural inversions for 168 individual sections in eight section zones (A–H) under 21 modeling scenarios.
 
 ## Reproduce the results
 
